@@ -1,0 +1,12 @@
+- [ ] Dashboard Layout Update
+    - [ ] Add `NestedScrollView`
+    - [ ] Create 2x2 Grid of `MaterialCardView` for Stats
+    - [ ] Add Icons and Labels for Users, Questions, Attempts, Requests
+- [ ] Dashboard Activity Logic
+    - [ ] Initialize Stat Views
+    - [ ] Implement `fetchStatistics()` using Aggregate queries
+    - [ ] Handle Navigation from Card Clicks
+    - [ ] Refresh stats in `onResume()`
+- [ ] Verification
+    - [ ] Build project
+    - [ ] Check for Firestore index requirements in Logcat

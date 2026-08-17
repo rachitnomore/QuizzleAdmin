@@ -1,0 +1,9 @@
+- [x] Update `activity_dashboard.xml` with "Re-Attempt Requests" button
+- [x] Implement `ReattemptRequest.java` data model
+- [x] Create `item_reattempt_request.xml` layout for request cards
+- [x] Create `activity_reattempt_requests.xml` for the request list
+- [x] Implement `ReattemptRequestAdapter.java`
+- [x] Implement `ReattemptRequestsActivity.java` with Approve/Reject logic
+- [x] Link new activity in `DashboardActivity.java`
+- [x] Register `ReattemptRequestsActivity` in `AndroidManifest.xml`
+- [x] Verify build and functionality
